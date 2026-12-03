@@ -261,3 +261,18 @@ else:
     elif page == "My Certificate":
         st.header(ACADEMY)
         st.write(f"Awarded to **{st.session_state.user}** ({alabel}) • Coached by **{t_icon} {t_name}** • {len(st.session_state.done)} Modules Completed • {used_days} Active Day(s) • By **{AUTHOR}**")
+            st.markdown("---")
+    st.markdown(
+        "<div class='card' style='border-color:#34D399;'>"
+        "<b style='color:#34D399;'>🏦 OFFICIAL SA BANKING &amp; PAYSHAP DETAILS (PARENT-MANAGED)</b><br>"
+        "<span style='font-size:13px;'>"
+        "• <b>Account Holder:</b> [Dad's Full Name / Account Name]<br>"
+        "• <b>Bank Name:</b> [Capitec / FNB / Standard Bank / Nedbank / Absa]<br>"
+        "• <b>Account Number:</b> [Your Account Number]<br>"
+        "• <b>Branch Code:</b> [e.g., 470010 for Capitec / 250655 for FNB]<br>"
+        "• <b>PayShap ID:</b> [Your Cellphone@bank]<br>"
+        "• <b>Reference:</b> Student Name + Pass (R60 / R120 / R180)"
+        "</span></div>",
+        unsafe_allow_html=True
+    )
+
